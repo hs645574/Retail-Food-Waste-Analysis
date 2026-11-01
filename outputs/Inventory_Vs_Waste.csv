@@ -1,0 +1,21 @@
+ProductID,ProductName,CategoryName,Month,AverageStock,ReorderLevel,UnitsSold,UnitsWasted,WasteValue
+433042,Green Valley Strawberries 400g,Fruit & Vegetables,7,241.0,68,0.0,37.0,85.1
+822561,Nature's Pick Blueberries 200g,Fruit & Vegetables,9,210.0,67,0.0,33.0,105.60000000000001
+426792,Market Fresh Kiwi Fruit 2 Pack,Fruit & Vegetables,8,253.0,70,0.0,31.0,29.45
+993245,Nature's Pick Potatoes 1.5kg,Fruit & Vegetables,7,195.0,55,0.0,31.0,79.05
+120317,FreshFields Avocados 4 Pack,Fruit & Vegetables,7,236.0,64,3.0,30.0,60.0
+968118,Market Fresh Oranges 2 Pack,Fruit & Vegetables,7,214.0,61,1.0,30.0,28.499999999999996
+727241,Orchard Lane Baby Spinach 100g,Fruit & Vegetables,7,217.0,55,1.0,29.0,33.349999999999994
+260953,Green Valley Braeburn Apples 4 Pack,Fruit & Vegetables,9,176.0,56,2.0,29.0,56.55
+727241,Orchard Lane Baby Spinach 100g,Fruit & Vegetables,8,207.0,55,0.0,29.0,33.349999999999994
+365027,Nature's Pick Mixed Peppers 2 Pack,Fruit & Vegetables,8,202.0,65,0.0,28.0,33.6
+486887,Green Valley Baby Spinach 200g,Fruit & Vegetables,8,195.0,52,2.0,27.0,52.650000000000006
+426792,Market Fresh Kiwi Fruit 2 Pack,Fruit & Vegetables,7,256.0,70,4.0,27.0,25.65
+591012,Harvest Market Mixed Peppers 2 Pack,Fruit & Vegetables,8,207.0,61,1.0,26.0,29.9
+901442,Premium Produce Seedless Grapes 1kg,Fruit & Vegetables,8,138.0,56,0.0,26.0,146.9
+426792,Market Fresh Kiwi Fruit 2 Pack,Fruit & Vegetables,9,220.0,70,0.0,25.0,23.75
+365027,Nature's Pick Mixed Peppers 2 Pack,Fruit & Vegetables,7,189.0,65,0.0,25.0,30.0
+913789,Nature's Pick Kiwi Fruit 2 Pack,Fruit & Vegetables,7,178.0,47,1.0,25.0,27.500000000000004
+591012,Harvest Market Mixed Peppers 2 Pack,Fruit & Vegetables,9,200.0,61,1.0,25.0,28.749999999999996
+993245,Nature's Pick Potatoes 1.5kg,Fruit & Vegetables,9,203.0,55,2.0,25.0,63.74999999999999
+599662,Market Fresh Avocados 2 Pack,Fruit & Vegetables,8,225.0,65,4.0,25.0,26.25
