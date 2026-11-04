@@ -4,7 +4,6 @@
 
 This project analyses retail food waste to identify patterns, assess contributing factors and evaluate opportunities for inventory optimisation. It combines structured retail records with weather and customer-feedback data, then uses Python to analyse waste trends and explore whether operational variables can help identify higher-waste products.
 
-> **Data scope:** This analysis uses generated demonstration data. Results illustrate analytical capabilities and should be validated against operational data before business implementation.
 
 ## Business Problem
 
