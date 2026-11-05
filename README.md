@@ -4,14 +4,13 @@
 
 This project analyses retail food waste to identify patterns, assess contributing factors and evaluate opportunities for inventory optimisation. It combines structured retail records with weather and customer-feedback data, then uses Python to analyse waste trends and explore whether operational variables can help identify higher-waste products.
 
-
-## Business Problem
-
 ## Dashboard Preview
 
 ![Retail Food Waste Analysis Dashboard](Retail_Food_Waste_Dashboard.png)
 
 [Download the Tableau Workbook](Retail_Food_Waste_Analysis.twbx)
+
+## Business Problem
 
 Food waste can affect stock availability, operational efficiency and the value of unsold inventory. This project explores three questions:
 
