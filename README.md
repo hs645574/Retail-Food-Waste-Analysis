@@ -7,6 +7,12 @@ This project analyses retail food waste to identify patterns, assess contributin
 
 ## Business Problem
 
+## Dashboard Preview
+
+![Retail Food Waste Analysis Dashboard](Retail_Food_Waste_Dashboard.png)
+
+[Download the Tableau Workbook](Retail_Food_Waste_Analysis.twbx)
+
 Food waste can affect stock availability, operational efficiency and the value of unsold inventory. This project explores three questions:
 
 1. Which products and categories account for the most wasted units and estimated retail value?
