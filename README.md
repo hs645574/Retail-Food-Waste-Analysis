@@ -28,6 +28,12 @@ Food waste can affect stock availability, operational efficiency and the value o
 | scikit-learn                | Exploratory decision-tree classification                         |
 | Tableau                     | Dashboard and data visualisation                                 |
 
+## Analysis Workflow
+
+The following flowchart illustrates the steps involved in the retail food waste analysis, from data extraction using SQL Server and MongoDB to Python analysis and Tableau visualization.
+
+![Retail Food Waste Analysis Workflow](Analysis_Flowchart_Diagram.png)
+
 ## Analysis Approach
 
 1. Store retail transactions and inventory data in SQL Server.
