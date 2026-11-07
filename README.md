@@ -28,6 +28,12 @@ Food waste can affect stock availability, operational efficiency and the value o
 | scikit-learn                | Exploratory decision-tree classification                         |
 | Tableau                     | Dashboard and data visualisation                                 |
 
+## Database Schema (ERD)
+
+The Entity Relationship Diagram (ERD) illustrates the structure of the SQL Server retail database, including its main tables, primary keys, foreign keys, and relationships.
+
+![Retail Database Entity Relationship Diagram](Retail_Database_ERD.png)
+
 ## Analysis Workflow
 
 The following flowchart illustrates the steps involved in the retail food waste analysis, from data extraction using SQL Server and MongoDB to Python analysis and Tableau visualization.
