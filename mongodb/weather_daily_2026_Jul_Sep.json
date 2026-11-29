@@ -1,0 +1,1198 @@
+[
+  {
+    "date": "2026-07-01",
+    "temperatureC": {
+      "min": 12.5,
+      "max": 21.8,
+      "average": 17.1
+    },
+    "rainfallMm": 3.8,
+    "humidityPct": 61,
+    "condition": "Showers",
+    "windKph": 15.6,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-02",
+    "temperatureC": {
+      "min": 15.1,
+      "max": 25.1,
+      "average": 20.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 54,
+    "condition": "Cloudy",
+    "windKph": 11.9,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-03",
+    "temperatureC": {
+      "min": 17.0,
+      "max": 24.1,
+      "average": 20.6
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 58,
+    "condition": "Cloudy",
+    "windKph": 11.2,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-04",
+    "temperatureC": {
+      "min": 15.5,
+      "max": 24.9,
+      "average": 20.2
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 56,
+    "condition": "Partly Cloudy",
+    "windKph": 13.0,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-05",
+    "temperatureC": {
+      "min": 18.0,
+      "max": 26.4,
+      "average": 22.2
+    },
+    "rainfallMm": 10.3,
+    "humidityPct": 60,
+    "condition": "Rain",
+    "windKph": 21.5,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-06",
+    "temperatureC": {
+      "min": 17.4,
+      "max": 26.1,
+      "average": 21.8
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 69,
+    "condition": "Cloudy",
+    "windKph": 14.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-07",
+    "temperatureC": {
+      "min": 12.9,
+      "max": 21.7,
+      "average": 17.3
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 63,
+    "condition": "Sunny",
+    "windKph": 15.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-08",
+    "temperatureC": {
+      "min": 18.9,
+      "max": 26.4,
+      "average": 22.6
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 69,
+    "condition": "Partly Cloudy",
+    "windKph": 10.0,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-09",
+    "temperatureC": {
+      "min": 15.0,
+      "max": 23.7,
+      "average": 19.4
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 60,
+    "condition": "Mostly Sunny",
+    "windKph": 18.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-10",
+    "temperatureC": {
+      "min": 16.3,
+      "max": 24.9,
+      "average": 20.6
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 53,
+    "condition": "Mostly Sunny",
+    "windKph": 13.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-11",
+    "temperatureC": {
+      "min": 17.4,
+      "max": 25.6,
+      "average": 21.5
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 65,
+    "condition": "Mostly Sunny",
+    "windKph": 8.1,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-12",
+    "temperatureC": {
+      "min": 15.8,
+      "max": 23.8,
+      "average": 19.8
+    },
+    "rainfallMm": 9.2,
+    "humidityPct": 83,
+    "condition": "Rain",
+    "windKph": 18.7,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-13",
+    "temperatureC": {
+      "min": 13.9,
+      "max": 22.4,
+      "average": 18.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 63,
+    "condition": "Partly Cloudy",
+    "windKph": 22.7,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-14",
+    "temperatureC": {
+      "min": 17.7,
+      "max": 27.6,
+      "average": 22.6
+    },
+    "rainfallMm": 6.5,
+    "humidityPct": 81,
+    "condition": "Showers",
+    "windKph": 11.9,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-15",
+    "temperatureC": {
+      "min": 16.5,
+      "max": 24.7,
+      "average": 20.6
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 69,
+    "condition": "Sunny",
+    "windKph": 18.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-16",
+    "temperatureC": {
+      "min": 15.6,
+      "max": 24.4,
+      "average": 20.0
+    },
+    "rainfallMm": 6.6,
+    "humidityPct": 62,
+    "condition": "Showers",
+    "windKph": 17.2,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-17",
+    "temperatureC": {
+      "min": 17.2,
+      "max": 24.5,
+      "average": 20.9
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 56,
+    "condition": "Cloudy",
+    "windKph": 21.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-18",
+    "temperatureC": {
+      "min": 22.0,
+      "max": 29.8,
+      "average": 25.9
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 57,
+    "condition": "Mostly Sunny",
+    "windKph": 12.7,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-07-19",
+    "temperatureC": {
+      "min": 22.8,
+      "max": 29.7,
+      "average": 26.2
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 49,
+    "condition": "Sunny",
+    "windKph": 5.8,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-07-20",
+    "temperatureC": {
+      "min": 25.3,
+      "max": 35.4,
+      "average": 30.4
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 65,
+    "condition": "Sunny",
+    "windKph": 16.9,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-07-21",
+    "temperatureC": {
+      "min": 23.8,
+      "max": 33.2,
+      "average": 28.5
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 64,
+    "condition": "Mostly Sunny",
+    "windKph": 14.8,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-07-22",
+    "temperatureC": {
+      "min": 23.8,
+      "max": 30.2,
+      "average": 27.0
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 56,
+    "condition": "Mostly Sunny",
+    "windKph": 6.9,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-07-23",
+    "temperatureC": {
+      "min": 25.0,
+      "max": 32.6,
+      "average": 28.8
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 61,
+    "condition": "Sunny",
+    "windKph": 8.3,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-07-24",
+    "temperatureC": {
+      "min": 23.3,
+      "max": 32.3,
+      "average": 27.8
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 52,
+    "condition": "Sunny",
+    "windKph": 14.1,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-07-25",
+    "temperatureC": {
+      "min": 18.8,
+      "max": 24.9,
+      "average": 21.9
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 52,
+    "condition": "Sunny",
+    "windKph": 21.5,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-26",
+    "temperatureC": {
+      "min": 16.9,
+      "max": 24.8,
+      "average": 20.9
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 61,
+    "condition": "Partly Cloudy",
+    "windKph": 13.9,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-27",
+    "temperatureC": {
+      "min": 17.6,
+      "max": 28.5,
+      "average": 23.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 58,
+    "condition": "Cloudy",
+    "windKph": 23.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-28",
+    "temperatureC": {
+      "min": 13.0,
+      "max": 22.0,
+      "average": 17.5
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 53,
+    "condition": "Cloudy",
+    "windKph": 12.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-29",
+    "temperatureC": {
+      "min": 14.2,
+      "max": 24.3,
+      "average": 19.2
+    },
+    "rainfallMm": 6.0,
+    "humidityPct": 80,
+    "condition": "Showers",
+    "windKph": 19.6,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-30",
+    "temperatureC": {
+      "min": 14.5,
+      "max": 22.4,
+      "average": 18.4
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 60,
+    "condition": "Sunny",
+    "windKph": 13.7,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-07-31",
+    "temperatureC": {
+      "min": 12.5,
+      "max": 22.0,
+      "average": 17.2
+    },
+    "rainfallMm": 2.0,
+    "humidityPct": 65,
+    "condition": "Showers",
+    "windKph": 9.5,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-01",
+    "temperatureC": {
+      "min": 15.0,
+      "max": 23.1,
+      "average": 19.1
+    },
+    "rainfallMm": 1.5,
+    "humidityPct": 76,
+    "condition": "Light Rain",
+    "windKph": 11.6,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-02",
+    "temperatureC": {
+      "min": 14.1,
+      "max": 23.1,
+      "average": 18.6
+    },
+    "rainfallMm": 7.3,
+    "humidityPct": 69,
+    "condition": "Rain",
+    "windKph": 16.9,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-03",
+    "temperatureC": {
+      "min": 16.1,
+      "max": 22.2,
+      "average": 19.1
+    },
+    "rainfallMm": 3.5,
+    "humidityPct": 67,
+    "condition": "Light Rain",
+    "windKph": 10.4,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-04",
+    "temperatureC": {
+      "min": 15.7,
+      "max": 26.7,
+      "average": 21.2
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 62,
+    "condition": "Partly Cloudy",
+    "windKph": 11.2,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-05",
+    "temperatureC": {
+      "min": 15.8,
+      "max": 24.8,
+      "average": 20.3
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 67,
+    "condition": "Partly Cloudy",
+    "windKph": 8.9,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-06",
+    "temperatureC": {
+      "min": 16.2,
+      "max": 27.2,
+      "average": 21.7
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 69,
+    "condition": "Partly Cloudy",
+    "windKph": 16.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-07",
+    "temperatureC": {
+      "min": 13.7,
+      "max": 22.0,
+      "average": 17.9
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 76,
+    "condition": "Cloudy",
+    "windKph": 7.2,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-08",
+    "temperatureC": {
+      "min": 14.9,
+      "max": 23.5,
+      "average": 19.2
+    },
+    "rainfallMm": 0.9,
+    "humidityPct": 71,
+    "condition": "Light Rain",
+    "windKph": 9.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-09",
+    "temperatureC": {
+      "min": 17.7,
+      "max": 25.0,
+      "average": 21.4
+    },
+    "rainfallMm": 1.7,
+    "humidityPct": 66,
+    "condition": "Light Rain",
+    "windKph": 17.9,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-10",
+    "temperatureC": {
+      "min": 21.4,
+      "max": 31.2,
+      "average": 26.3
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 50,
+    "condition": "Mostly Sunny",
+    "windKph": 17.5,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-08-11",
+    "temperatureC": {
+      "min": 25.0,
+      "max": 32.6,
+      "average": 28.8
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 62,
+    "condition": "Sunny",
+    "windKph": 16.1,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-08-12",
+    "temperatureC": {
+      "min": 25.6,
+      "max": 33.6,
+      "average": 29.6
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 53,
+    "condition": "Mostly Sunny",
+    "windKph": 23.4,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-08-13",
+    "temperatureC": {
+      "min": 23.1,
+      "max": 29.9,
+      "average": 26.5
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 45,
+    "condition": "Mostly Sunny",
+    "windKph": 15.7,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-08-14",
+    "temperatureC": {
+      "min": 24.8,
+      "max": 35.5,
+      "average": 30.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 65,
+    "condition": "Sunny",
+    "windKph": 15.0,
+    "warmSpell": true
+  },
+  {
+    "date": "2026-08-15",
+    "temperatureC": {
+      "min": 19.2,
+      "max": 25.9,
+      "average": 22.5
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 60,
+    "condition": "Sunny",
+    "windKph": 20.1,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-16",
+    "temperatureC": {
+      "min": 15.9,
+      "max": 24.7,
+      "average": 20.3
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 61,
+    "condition": "Cloudy",
+    "windKph": 16.7,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-17",
+    "temperatureC": {
+      "min": 14.6,
+      "max": 25.2,
+      "average": 19.9
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 59,
+    "condition": "Sunny",
+    "windKph": 11.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-18",
+    "temperatureC": {
+      "min": 14.6,
+      "max": 24.5,
+      "average": 19.6
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 68,
+    "condition": "Sunny",
+    "windKph": 20.4,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-19",
+    "temperatureC": {
+      "min": 13.0,
+      "max": 20.1,
+      "average": 16.6
+    },
+    "rainfallMm": 6.8,
+    "humidityPct": 77,
+    "condition": "Showers",
+    "windKph": 17.5,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-20",
+    "temperatureC": {
+      "min": 16.5,
+      "max": 26.1,
+      "average": 21.3
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 76,
+    "condition": "Mostly Sunny",
+    "windKph": 7.0,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-21",
+    "temperatureC": {
+      "min": 16.5,
+      "max": 25.6,
+      "average": 21.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 54,
+    "condition": "Partly Cloudy",
+    "windKph": 14.6,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-22",
+    "temperatureC": {
+      "min": 15.3,
+      "max": 25.6,
+      "average": 20.5
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 74,
+    "condition": "Cloudy",
+    "windKph": 23.2,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-23",
+    "temperatureC": {
+      "min": 16.3,
+      "max": 25.3,
+      "average": 20.8
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 76,
+    "condition": "Cloudy",
+    "windKph": 7.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-24",
+    "temperatureC": {
+      "min": 15.8,
+      "max": 23.1,
+      "average": 19.5
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 58,
+    "condition": "Mostly Sunny",
+    "windKph": 5.7,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-25",
+    "temperatureC": {
+      "min": 16.8,
+      "max": 25.3,
+      "average": 21.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 58,
+    "condition": "Cloudy",
+    "windKph": 11.5,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-26",
+    "temperatureC": {
+      "min": 18.4,
+      "max": 26.7,
+      "average": 22.5
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 59,
+    "condition": "Partly Cloudy",
+    "windKph": 19.6,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-27",
+    "temperatureC": {
+      "min": 14.4,
+      "max": 24.3,
+      "average": 19.4
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 76,
+    "condition": "Mostly Sunny",
+    "windKph": 17.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-28",
+    "temperatureC": {
+      "min": 18.4,
+      "max": 25.8,
+      "average": 22.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 57,
+    "condition": "Mostly Sunny",
+    "windKph": 14.5,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-29",
+    "temperatureC": {
+      "min": 14.6,
+      "max": 23.6,
+      "average": 19.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 59,
+    "condition": "Sunny",
+    "windKph": 9.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-30",
+    "temperatureC": {
+      "min": 11.8,
+      "max": 21.8,
+      "average": 16.8
+    },
+    "rainfallMm": 10.0,
+    "humidityPct": 77,
+    "condition": "Rain",
+    "windKph": 17.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-08-31",
+    "temperatureC": {
+      "min": 16.8,
+      "max": 26.9,
+      "average": 21.9
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 75,
+    "condition": "Sunny",
+    "windKph": 5.1,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-01",
+    "temperatureC": {
+      "min": 9.2,
+      "max": 19.1,
+      "average": 14.2
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 81,
+    "condition": "Cloudy",
+    "windKph": 7.9,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-02",
+    "temperatureC": {
+      "min": 10.2,
+      "max": 19.1,
+      "average": 14.7
+    },
+    "rainfallMm": 10.4,
+    "humidityPct": 86,
+    "condition": "Rain",
+    "windKph": 8.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-03",
+    "temperatureC": {
+      "min": 12.9,
+      "max": 20.4,
+      "average": 16.6
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 65,
+    "condition": "Partly Cloudy",
+    "windKph": 14.0,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-04",
+    "temperatureC": {
+      "min": 14.7,
+      "max": 22.9,
+      "average": 18.8
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 63,
+    "condition": "Sunny",
+    "windKph": 13.2,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-05",
+    "temperatureC": {
+      "min": 11.4,
+      "max": 20.9,
+      "average": 16.1
+    },
+    "rainfallMm": 1.0,
+    "humidityPct": 82,
+    "condition": "Showers",
+    "windKph": 18.1,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-06",
+    "temperatureC": {
+      "min": 11.8,
+      "max": 21.8,
+      "average": 16.8
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 76,
+    "condition": "Partly Cloudy",
+    "windKph": 13.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-07",
+    "temperatureC": {
+      "min": 15.1,
+      "max": 23.4,
+      "average": 19.2
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 76,
+    "condition": "Sunny",
+    "windKph": 5.6,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-08",
+    "temperatureC": {
+      "min": 11.9,
+      "max": 20.7,
+      "average": 16.3
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 61,
+    "condition": "Cloudy",
+    "windKph": 8.4,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-09",
+    "temperatureC": {
+      "min": 13.6,
+      "max": 22.3,
+      "average": 17.9
+    },
+    "rainfallMm": 11.8,
+    "humidityPct": 71,
+    "condition": "Rain",
+    "windKph": 15.0,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-10",
+    "temperatureC": {
+      "min": 8.8,
+      "max": 17.4,
+      "average": 13.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 72,
+    "condition": "Cloudy",
+    "windKph": 18.6,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-11",
+    "temperatureC": {
+      "min": 12.4,
+      "max": 18.9,
+      "average": 15.6
+    },
+    "rainfallMm": 3.2,
+    "humidityPct": 72,
+    "condition": "Showers",
+    "windKph": 5.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-12",
+    "temperatureC": {
+      "min": 12.5,
+      "max": 21.6,
+      "average": 17.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 76,
+    "condition": "Sunny",
+    "windKph": 19.0,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-13",
+    "temperatureC": {
+      "min": 10.3,
+      "max": 20.4,
+      "average": 15.3
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 76,
+    "condition": "Sunny",
+    "windKph": 15.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-14",
+    "temperatureC": {
+      "min": 13.4,
+      "max": 20.9,
+      "average": 17.1
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 64,
+    "condition": "Cloudy",
+    "windKph": 16.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-15",
+    "temperatureC": {
+      "min": 10.3,
+      "max": 18.6,
+      "average": 14.5
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 82,
+    "condition": "Partly Cloudy",
+    "windKph": 19.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-16",
+    "temperatureC": {
+      "min": 9.2,
+      "max": 17.4,
+      "average": 13.3
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 72,
+    "condition": "Mostly Sunny",
+    "windKph": 8.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-17",
+    "temperatureC": {
+      "min": 11.2,
+      "max": 20.0,
+      "average": 15.6
+    },
+    "rainfallMm": 7.7,
+    "humidityPct": 75,
+    "condition": "Rain",
+    "windKph": 15.9,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-18",
+    "temperatureC": {
+      "min": 11.8,
+      "max": 18.7,
+      "average": 15.2
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 75,
+    "condition": "Sunny",
+    "windKph": 22.3,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-19",
+    "temperatureC": {
+      "min": 13.3,
+      "max": 20.7,
+      "average": 17.0
+    },
+    "rainfallMm": 5.6,
+    "humidityPct": 86,
+    "condition": "Light Rain",
+    "windKph": 15.6,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-20",
+    "temperatureC": {
+      "min": 10.3,
+      "max": 18.8,
+      "average": 14.6
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 70,
+    "condition": "Sunny",
+    "windKph": 11.6,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-21",
+    "temperatureC": {
+      "min": 12.0,
+      "max": 20.9,
+      "average": 16.4
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 61,
+    "condition": "Cloudy",
+    "windKph": 6.2,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-22",
+    "temperatureC": {
+      "min": 12.2,
+      "max": 19.7,
+      "average": 15.9
+    },
+    "rainfallMm": 9.0,
+    "humidityPct": 72,
+    "condition": "Rain",
+    "windKph": 12.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-23",
+    "temperatureC": {
+      "min": 10.1,
+      "max": 18.5,
+      "average": 14.3
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 66,
+    "condition": "Partly Cloudy",
+    "windKph": 20.1,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-24",
+    "temperatureC": {
+      "min": 8.7,
+      "max": 16.8,
+      "average": 12.8
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 63,
+    "condition": "Cloudy",
+    "windKph": 20.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-25",
+    "temperatureC": {
+      "min": 11.8,
+      "max": 22.3,
+      "average": 17.1
+    },
+    "rainfallMm": 9.8,
+    "humidityPct": 75,
+    "condition": "Rain",
+    "windKph": 17.8,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-26",
+    "temperatureC": {
+      "min": 9.2,
+      "max": 18.8,
+      "average": 14.0
+    },
+    "rainfallMm": 5.0,
+    "humidityPct": 82,
+    "condition": "Showers",
+    "windKph": 18.6,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-27",
+    "temperatureC": {
+      "min": 9.8,
+      "max": 19.3,
+      "average": 14.6
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 63,
+    "condition": "Partly Cloudy",
+    "windKph": 14.4,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-28",
+    "temperatureC": {
+      "min": 13.5,
+      "max": 22.5,
+      "average": 18.0
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 63,
+    "condition": "Partly Cloudy",
+    "windKph": 6.9,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-29",
+    "temperatureC": {
+      "min": 9.6,
+      "max": 20.7,
+      "average": 15.1
+    },
+    "rainfallMm": 8.7,
+    "humidityPct": 86,
+    "condition": "Rain",
+    "windKph": 23.5,
+    "warmSpell": false
+  },
+  {
+    "date": "2026-09-30",
+    "temperatureC": {
+      "min": 11.9,
+      "max": 20.8,
+      "average": 16.4
+    },
+    "rainfallMm": 0.0,
+    "humidityPct": 73,
+    "condition": "Sunny",
+    "windKph": 12.7,
+    "warmSpell": false
+  }
+]
